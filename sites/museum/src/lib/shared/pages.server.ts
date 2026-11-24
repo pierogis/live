@@ -33,6 +33,7 @@ export function gamePages<L extends Picture, S>({
 				index,
 				title: `${level.name} · ${game.name} · museum`,
 				description: `${game.name} level ${index + 1}: ${level.name}`,
+				floating: false,
 				initial: build(level)
 			};
 		},

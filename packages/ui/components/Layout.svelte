@@ -7,13 +7,22 @@
 	interface Props {
 		title: string;
 		github: { repo: string };
+		floating?: boolean;
 		nav?: Snippet;
 		children?: Snippet;
 		footer?: Snippet;
 		theme?: Snippet;
 	}
 
-	let { title, github, nav: nav_render, children, footer: footer_render, theme }: Props = $props();
+	let {
+		title,
+		github,
+		floating,
+		nav: nav_render,
+		children,
+		footer: footer_render,
+		theme
+	}: Props = $props();
 </script>
 
 {#snippet title_snippet()}
@@ -22,7 +31,7 @@
 	</Interactable>
 {/snippet}
 
-<Layout title={title_snippet}>
+<Layout title={title_snippet} {floating}>
 	{#snippet nav()}
 		{@render nav_render?.()}
 	{/snippet}

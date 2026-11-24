@@ -22,6 +22,7 @@
 <ThemeProvider>
 	<Layout
 		title="museum"
+		floating={page.data.floating}
 		github={{ repo: 'https://github.com/pierogis/live/tree/main/sites/museum' }}
 	>
 		{@render children?.()}
