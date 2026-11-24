@@ -58,33 +58,22 @@ function frames(path: Point[], origin: Point): Keyframe[] {
 
 export class AntLayer extends Sprites {
 	#layer: HTMLElement;
-	#arrived: (hex: string, at: number) => void;
 	#stride: () => number;
-	// Blocks a drawn ant is still walking to; the board keeps them in sight, since the engine's
-	// clock and the animations' can drift apart.
-	readonly bound = new Set<number>();
-	#coming = new Map<string, number>();
 
-	constructor(
-		layer: HTMLElement,
-		arrived: (hex: string, at: number) => void,
-		stride: () => number
-	) {
+	constructor(layer: HTMLElement, stride: () => number) {
 		super();
 		this.#layer = layer;
-		this.#arrived = arrived;
 		this.#stride = stride;
 	}
 
-	run(path: Point[], cell: number, at: number, hex: string, size: number) {
+	// Lands at `at`, the tick the engine eats its food.
+	run(path: Point[], at: number, hex: string, size: number) {
 		if (this.size >= MAX_ANTS || path.length < 2 || !canAnimate()) return;
 		const origin = path[0];
 		const node = document.createElement('div');
 		node.className = 'ant';
 		node.style.cssText = `--size:${size}px;--crumb:${hex};left:${origin.x}px;top:${origin.y}px`;
 		const ant = this.add(this.#layer, node);
-		this.bound.add(cell);
-		this.#coming.set(hex, this.coming(hex) + 1);
 
 		const duration = Math.max(100, at - performance.now());
 		const stride = this.#stride();
@@ -94,9 +83,6 @@ export class AntLayer extends Sprites {
 			fill: 'forwards'
 		});
 		out.onfinish = () => {
-			this.bound.delete(cell);
-			this.#coming.set(hex, this.coming(hex) - 1);
-			this.#arrived(hex, at);
 			const back = this.animate(ant, frames([...path].reverse(), origin), {
 				duration,
 				easing: inStep(duration, stride, false),
@@ -104,15 +90,5 @@ export class AntLayer extends Sprites {
 			});
 			back.onfinish = () => this.drop(ant);
 		};
-	}
-
-	coming(hex: string): number {
-		return this.#coming.get(hex) ?? 0;
-	}
-
-	clear() {
-		super.clear();
-		this.bound.clear();
-		this.#coming.clear();
 	}
 }

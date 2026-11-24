@@ -147,7 +147,7 @@
 				"LIWWIIIIWIWIBWIIIWIIIIIIWIWI",
 				"LIWIWIIIIWIIWIWIWIWWIIWIIWII"
 			],
-			"seed": 0,
+			"seed": 1,
 			"wins": 1,
 			"breaks": 0,
 			"cruxes": 0,
@@ -198,7 +198,7 @@
 				"IILGLIIIIIWWILGLGGLGIIIRIIII",
 				"IILLLGIIWWWLLLGGLLGGGIIIIWII"
 			],
-			"seed": 2,
+			"seed": 4,
 			"wins": 1,
 			"breaks": 0,
 			"cruxes": 0,
@@ -249,7 +249,7 @@
 				"IIIIIIWWLLIIIIIIWIIIIWIIIIIW",
 				"IIILIBWWBLLIIBLLLLLIIWIIBIII"
 			],
-			"seed": 0,
+			"seed": 1,
 			"wins": 1,
 			"breaks": 0,
 			"cruxes": 0,
@@ -299,7 +299,7 @@
 				"WBLLLIIGLGLLGIIWIWIIILIIIIII",
 				"ILLBIIIGGGLLGIIIWIIIIWIIWIII"
 			],
-			"seed": 1,
+			"seed": 0,
 			"wins": 1,
 			"breaks": 0,
 			"cruxes": 0,
@@ -449,8 +449,8 @@
 				"IIIIIIIIIIILLIIIIIIIIIIIIIIB",
 				"IIBIIBIIIIILIBIIIIIIIIIIIIIB"
 			],
-			"seed": 1,
-			"wins": 0.88,
+			"seed": 0,
+			"wins": 1,
 			"breaks": 0,
 			"cruxes": 0,
 			"spread": 0,
@@ -551,7 +551,7 @@
 				"LLGGLLLLILLLWBWIIIWWIIIIIBBI",
 				"LILGGGLLLLWWWBWIBBIIIIIIIBIB"
 			],
-			"seed": 0,
+			"seed": 3,
 			"wins": 1,
 			"breaks": 0,
 			"cruxes": 0,

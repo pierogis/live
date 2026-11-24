@@ -51,12 +51,12 @@
 				"RRYVVVVOOOOOOOOOOOOOOOOOVVVVYR",
 				"RYRYYYVVVVVVVVVOVVVVVVVVVYYYRG"
 			],
-			"seed": 0,
+			"seed": 1,
 			"push": 1,
-			"deal": "113121110001133334244424311411242232120",
-			"wins": 0.75,
-			"tries": [1, 1.5, 2.8],
-			"focus": 0.93,
+			"deal": "1420242101404024041040142222320422221",
+			"wins": 0.5,
+			"tries": [2, 2, 2.8],
+			"focus": 1,
 			"breaks": 0,
 			"cruxes": 0,
 			"spread": 0
@@ -220,11 +220,13 @@
 			],
 			"seed": 1,
 			"wins": 1,
-			"tries": [1, 1, 1],
-			"focus": 1,
+			"tries": [1.2, 2, 3.8],
+			"focus": 0.74,
 			"breaks": 0,
 			"cruxes": 0,
-			"spread": 0
+			"spread": 0,
+			"push": 1,
+			"deal": "1242431002022203130313204431403230111000"
 		},
 		{
 			"id": "giancarlo-mola-stretch",
@@ -272,13 +274,14 @@
 				"RRRRRRVVRVVVYYRRRRRRYVVDCOCDVD",
 				"RVRYYYRYYYRGRRRYRYRRYVDDDDDDDD"
 			],
-			"seed": 0,
-			"wins": 1,
-			"tries": [1, 1, 1.8],
+			"seed": 1,
+			"wins": 0.69,
+			"tries": [1, 2, 3],
 			"focus": 1,
-			"breaks": 0,
-			"cruxes": 0,
-			"spread": 0
+			"breaks": 1,
+			"cruxes": 1,
+			"spread": 1,
+			"push": 1
 		},
 		{
 			"id": "giancarlo-mola-cat-face",
@@ -326,7 +329,7 @@
 				"VVYRYRRYYVVOOOOOOOOOVVYYRBRRBR"
 			],
 			"seed": 4,
-			"wins": 0.38,
+			"wins": 0.44,
 			"tries": [1, 2, 3],
 			"focus": 1,
 			"breaks": 0,
@@ -379,13 +382,14 @@
 				"YYVVVVVVYYRRRRRRRRRRYYVVVVVYRR",
 				"RYYYVVVYYRRRRRYYYYYYYYYYYYYYRR"
 			],
-			"seed": 1,
+			"seed": 2,
 			"wins": 1,
-			"tries": [1, 1, 1],
+			"tries": [1, 1.5, 2],
 			"focus": 1,
 			"breaks": 0,
 			"cruxes": 0,
-			"spread": 0
+			"spread": 0,
+			"push": 1
 		},
 		{
 			"id": "giancarlo-mola-leap",
@@ -433,9 +437,9 @@
 				"YVVDCOCDVDDVYVYYRRRRRRRRRRRRRR",
 				"YVDDDDDDDDVOVVYRVRRGRRGRRGRRGR"
 			],
-			"seed": 2,
-			"wins": 0.69,
-			"tries": [2, 3, 3],
+			"seed": 5,
+			"wins": 0.56,
+			"tries": [1, 2, 3],
 			"focus": 1,
 			"breaks": 0,
 			"cruxes": 0,
@@ -487,13 +491,13 @@
 				"YVVOOOOVOOOOVOOOOVOOOOVVYRWRWR",
 				"YYVVVVVVVVVVVVVVVVVVVVVYYRRRRR"
 			],
-			"seed": 0,
-			"wins": 1,
+			"seed": 4,
+			"wins": 0.94,
 			"tries": [1, 1, 1],
 			"focus": 1,
-			"breaks": 0,
-			"cruxes": 0,
-			"spread": 0
+			"breaks": 1,
+			"cruxes": 1,
+			"spread": 1
 		},
 		{
 			"id": "giancarlo-mola-fish-catch",
@@ -543,7 +547,7 @@
 			],
 			"seed": 5,
 			"wins": 0.38,
-			"tries": [1, 1, 1.8],
+			"tries": [1, 1.5, 2],
 			"focus": 1,
 			"breaks": 0,
 			"cruxes": 0,
@@ -596,7 +600,7 @@
 				"ORORBRYVVOOOVOOOVVVVVVVVYYRRWR",
 				"RRRRRRYYVVVVVVVVVVVVVYYYYRRRRR"
 			],
-			"seed": 1,
+			"seed": 0,
 			"wins": 1,
 			"tries": [1, 1, 1],
 			"focus": 1,
@@ -651,15 +655,14 @@
 				"RYYVVVVVVVVVVVVYYBRYVDDDDDDDDV",
 				"RRYYYYYVVVVVVVYYRRRYVVVVVVVVVV"
 			],
-			"seed": 2,
-			"push": 1,
-			"deal": "11002004310240000322243303120201224432",
-			"wins": 0.56,
-			"tries": [1, 1.5, 2],
-			"focus": 1,
+			"seed": 0,
+			"deal": "00224010130142433322133230122030112203333",
+			"wins": 0.44,
+			"tries": [1, 2, 3],
+			"focus": 0.9,
 			"breaks": 1,
-			"cruxes": 1,
-			"spread": 1
+			"cruxes": 2,
+			"spread": 2
 		}
 	]
 }

@@ -70,9 +70,19 @@ export interface State {
 	lockAt: number[];
 	slots: (Colony | null)[];
 	walking: Ant[];
+	// Ticks since the level began; ants land on ticks that are multiples of gear, the music's beat.
+	t: number;
+	gear: Gear;
 	moves: number;
 	intended?: number[];
 	dispensers?: Dispenser[];
+}
+
+export type Gear = 2 | 4;
+
+// Landings fall on quarters while few ants walk, on eighths once it's busy.
+export function crowdGear(walking: number, gear: Gear): Gear {
+	return walking <= (gear === 4 ? 5 : 3) ? 4 : 2;
 }
 
 export const DISPENSER = -2;
@@ -386,6 +396,7 @@ function sendOut(s: State, quick: boolean, { cols, free }: Allowed): Sent {
 		const ant = dispatch(s, slots[k]!, ground, k);
 		if (ant) dispatched.push(ant);
 	}
+	land(s, dispatched);
 	freeSlots(s);
 	return { ok: true, sent, dispatched };
 }
@@ -492,6 +503,16 @@ export function antPath(s: State, d: Dispatch): { x: number; y: number }[] {
 	pts.reverse();
 	pts.push({ x: cell % s.w, y: Math.floor(cell / s.w) });
 	return pts;
+}
+
+function land(s: State, dispatched: Dispatch[]) {
+	if (!dispatched.length) return;
+	s.gear = crowdGear(s.walking.length, s.gear);
+	const from = s.walking.length - dispatched.length;
+	dispatched.forEach((d, k) => {
+		d.eta = Math.ceil((s.t + d.eta) / s.gear) * s.gear - s.t;
+		s.walking[from + k].eta = d.eta;
+	});
 }
 
 function dispatch(s: State, e: Colony, ground: Ground, slot: number): Dispatch | null {
@@ -681,6 +702,7 @@ export function tick(s: State): TickResult {
 }
 
 function step(s: State, quick: boolean): TickResult {
+	s.t++;
 	const before = outside(s);
 	const wasLocked = s.locks.map((key, k) => key >= 0 && s.alive[key] && hasLock(s, k, before));
 	const eaten: TickResult['eaten'] = [];
@@ -713,6 +735,7 @@ function step(s: State, quick: boolean): TickResult {
 		if (ant) dispatched.push(ant);
 		else e.cool = 0;
 	});
+	land(s, dispatched);
 	freeSlots(s);
 	const unlocked = wasLocked.flatMap((was, k) => (was && !hasLock(s, k, ground.out) ? [k] : []));
 	return { eaten, unlocked, dispatched, won: isWon(s) };
@@ -867,6 +890,7 @@ function idleTicks(s: State): number {
 }
 
 function skip(s: State, ticks: number) {
+	s.t += ticks;
 	for (const a of s.walking) a.eta -= ticks;
 	for (const e of s.slots) {
 		if (!e || e.n <= 0) continue;
@@ -1185,6 +1209,8 @@ export function planPlay(
 		lockAt: [0],
 		slots: new Array(tune.slots).fill(null),
 		walking: [],
+		t: 0,
+		gear: 2,
 		moves: 0
 	};
 	const dispensers = placeDispensers(base, tune, rng);

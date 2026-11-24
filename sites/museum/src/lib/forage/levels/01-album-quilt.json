@@ -438,7 +438,7 @@
 				"GWWWWWWWWWWWWWWWWWWWWRWWWG",
 				"RGGGGGGGGGGGGGGGGGGGGGGGGR"
 			],
-			"seed": 2,
+			"seed": 0,
 			"wins": 1,
 			"breaks": 0,
 			"cruxes": 0,
@@ -587,7 +587,7 @@
 				"GWWWWWWWWWWWWPBWWWWWWWWWWG",
 				"RGGGGGGGGGGGGBGGGGGGGGGGGR"
 			],
-			"seed": 0,
+			"seed": 5,
 			"wins": 1,
 			"breaks": 0,
 			"cruxes": 0,

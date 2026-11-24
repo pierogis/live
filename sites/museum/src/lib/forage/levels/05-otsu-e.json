@@ -48,13 +48,15 @@
 				"WKKKWWKRRRRRKWWWWWWKRRRRRKWWWW",
 				"WWKWWWWSKSKKWWWWWWWWSKSKSWWWWW"
 			],
-			"seed": 8,
-			"wins": 0.31,
+			"seed": 9,
+			"wins": 0.63,
 			"breaks": 1,
 			"cruxes": 1,
 			"spread": 1,
-			"tries": [1.2, 2, 2.8],
-			"focus": 0.78
+			"tries": [1, 2, 2.8],
+			"focus": 1,
+			"push": -1,
+			"deal": "11223400022400411101314322233044331222"
 		},
 		{
 			"id": "otsu-e-wisteria-maiden",
@@ -101,13 +103,14 @@
 				"WWKRSRSRSRSRSRSRSRSRSRSKWWWWWW",
 				"WWKKKKKKKKKKKKKKKKKKKKKKWWYWWW"
 			],
-			"seed": 3,
-			"wins": 0.25,
+			"seed": 1,
+			"wins": 1,
 			"breaks": 0,
 			"cruxes": 0,
 			"spread": 0,
-			"tries": [2, 3, 4.8],
-			"focus": 1
+			"tries": [1, 1, 1],
+			"focus": 1,
+			"push": 1
 		},
 		{
 			"id": "otsu-e-thunder-god",
@@ -155,12 +158,14 @@
 				"WWWWWWBWWWWWWWBWWWWBWWNWWKYKWW"
 			],
 			"seed": 0,
-			"wins": 1,
+			"wins": 0.81,
 			"breaks": 0,
 			"cruxes": 0,
 			"spread": 0,
-			"tries": [1, 1, 1],
-			"focus": 1
+			"tries": [2, 2, 3],
+			"focus": 1,
+			"push": 1,
+			"deal": "212000020212400332111111333324444214403"
 		},
 		{
 			"id": "otsu-e-hawk",
@@ -208,13 +213,13 @@
 				"WWKNKWYYWYWYWYWYWKKKKKWYKNKWWW",
 				"WWWKWWYWWWWWWWWWWWWWWWWYWKWWWW"
 			],
-			"seed": 1,
-			"wins": 1,
+			"seed": 2,
+			"wins": 0.25,
 			"breaks": 0,
 			"cruxes": 0,
 			"spread": 0,
-			"tries": [1, 1, 1],
-			"focus": 1
+			"tries": [2, 3, 4],
+			"focus": 0.86
 		},
 		{
 			"id": "otsu-e-benkei",
@@ -260,14 +265,13 @@
 				"WYWWWWKFFFFKWWWWWWWKFFFFKWWWWW",
 				"WWWWWYWYFYKWWWWWWWWWKYFYWYWWWW"
 			],
-			"seed": 3,
-			"wins": 0.56,
+			"seed": 7,
+			"wins": 0.06,
 			"breaks": 0,
-			"cruxes": 1,
-			"spread": 1,
-			"tries": [1, 1.5, 2],
-			"focus": 1,
-			"deal": "1301111223214003334443434113413103412"
+			"cruxes": 0,
+			"spread": 0,
+			"tries": [1, 2, 2],
+			"focus": 1
 		},
 		{
 			"id": "otsu-e-the-ladder",
@@ -314,14 +318,14 @@
 				"KYYYYYYYYYYYYYYYYYYYYYKWNWWWWK",
 				"YKKKKKKKKKKKKKKKKKKKKKWWNWWWWK"
 			],
-			"seed": 1,
+			"seed": 0,
 			"wins": 1,
-			"breaks": 1,
-			"cruxes": 1,
-			"spread": 1,
-			"tries": [1, 2.5, 3],
-			"focus": 0.91,
-			"deal": "022244104000011143304012232333443231"
+			"breaks": 0,
+			"cruxes": 0,
+			"spread": 0,
+			"tries": [1, 2, 3],
+			"focus": 1,
+			"push": 1
 		},
 		{
 			"id": "otsu-e-lost-drum",
@@ -367,13 +371,13 @@
 				"DDDDDDDDDDDDDDDDDDDDDDDDDDDDDD",
 				"SBDDBSSBDDBSSBDDBSSBDDBSSBDDBS"
 			],
-			"seed": 8,
-			"wins": 0.31,
-			"breaks": 0,
+			"seed": 2,
+			"wins": 0.19,
+			"breaks": 1,
 			"cruxes": 1,
 			"spread": 1,
-			"tries": [1, 2.5, 4.6],
-			"focus": 0.91
+			"tries": [1, 1, 1],
+			"focus": 1
 		},
 		{
 			"id": "otsu-e-spear-man",
@@ -419,8 +423,8 @@
 				"KWWWYYYFKKWWWWWWWWWWWWWWKYYYWW",
 				"KWWWWWWKWWWWWWWWWWWWWWWWWWNWWW"
 			],
-			"seed": 1,
-			"wins": 1,
+			"seed": 7,
+			"wins": 0.56,
 			"breaks": 0,
 			"cruxes": 0,
 			"spread": 0,
@@ -473,13 +477,14 @@
 				"SBBBBBWWWWWWWKKBBBKKKYYYYYYYYY",
 				"BWWWWWBBSWWWKBWWWWWBWKKKKKKKKK"
 			],
-			"seed": 2,
-			"wins": 0.88,
+			"seed": 0,
+			"wins": 1,
 			"breaks": 0,
-			"cruxes": 0,
-			"spread": 0,
-			"tries": [1, 3, 3],
-			"focus": 1
+			"cruxes": 1,
+			"spread": 1,
+			"tries": [2, 2, 3],
+			"focus": 1,
+			"push": 1
 		},
 		{
 			"id": "otsu-e-catfish",
@@ -527,11 +532,11 @@
 				"KKKKKKKKKKKKKKBWWSWWBBWWWWBBWW"
 			],
 			"seed": 2,
-			"wins": 0.31,
+			"wins": 0.81,
 			"breaks": 0,
 			"cruxes": 0,
 			"spread": 0,
-			"tries": [1, 1, 2],
+			"tries": [1, 2, 2],
 			"focus": 1
 		},
 		{
@@ -579,13 +584,13 @@
 				"KGGGGGGKGGGGGGKGGGGGGKGGGGGGKW",
 				"WWWWWWWWWWWWWWWWWWWWWWWWWWWWWW"
 			],
-			"seed": 0,
-			"wins": 0.31,
+			"seed": 8,
+			"wins": 0.56,
 			"breaks": 0,
 			"cruxes": 0,
 			"spread": 0,
-			"tries": [1.2, 2, 3.8],
-			"focus": 1
+			"tries": [1, 2, 2],
+			"focus": 0.92
 		},
 		{
 			"id": "otsu-e-blind-man",
@@ -631,15 +636,14 @@
 				"WGWNWKFFFKGWWWWKFFFKSKWWWKSKWW",
 				"GWGNWWKFKGYGWWWWKFKKKWWWWKKWGW"
 			],
-			"seed": 1,
+			"seed": 0,
 			"wins": 0.63,
-			"breaks": 0,
-			"cruxes": 0,
-			"spread": 0,
+			"breaks": 1,
+			"cruxes": 1,
+			"spread": 1,
 			"tries": [1, 1, 1],
 			"focus": 1,
-			"push": -1,
-			"deal": "2221210111340001134011110412342033244122"
+			"deal": "2412124114011100242222103232221014230130210"
 		}
 	]
 }

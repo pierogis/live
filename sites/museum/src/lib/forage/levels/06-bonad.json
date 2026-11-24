@@ -53,14 +53,13 @@
 				"LLWLBBBBLLWLBBBBLLWLBBBBLLWLBB",
 				"NNNNNNNNNNNNNNNNNNNNNNNNNNNNNN"
 			],
-			"seed": 9,
-			"wins": 0.38,
-			"breaks": 2,
-			"cruxes": 3,
+			"seed": 0,
+			"wins": 1,
+			"breaks": 1,
+			"cruxes": 2,
 			"spread": 2,
-			"tries": [1, 2, 2],
-			"focus": 1,
-			"deal": "441021012220010044230333334004411111"
+			"tries": [2.2, 3, 5],
+			"focus": 0.98
 		},
 		{
 			"id": "bonad-gold",
@@ -110,13 +109,13 @@
 				"BBLLWLBBBBLLWLBBBBLLWLBBBBLLWL",
 				"NNNNNNNNNNNNNNNNNNNNNNNNNNNNNN"
 			],
-			"seed": 5,
-			"wins": 1,
-			"breaks": 1,
-			"cruxes": 2,
-			"spread": 2,
-			"push": -1,
-			"tries": [1.2, 2, 3.8],
+			"seed": 1,
+			"wins": 0.19,
+			"breaks": 0,
+			"cruxes": 0,
+			"spread": 0,
+			"push": 1,
+			"tries": [1.2, 3, 3.8],
 			"focus": 1
 		},
 		{
@@ -169,15 +168,14 @@
 				"BBBBLLWLBBBBLLWLBBBBLLWLBBBBLL",
 				"NNNNNNNNNNNNNNNNNNNNNNNNNNNNNN"
 			],
-			"seed": 1,
-			"wins": 0.44,
+			"seed": 5,
+			"wins": 0.63,
 			"breaks": 0,
 			"cruxes": 1,
 			"spread": 1,
-			"tries": [1, 2, 3],
-			"focus": 1,
-			"push": -1,
-			"deal": "004111111000011113333231412302424240333301433"
+			"tries": [2, 3, 3.8],
+			"focus": 0.66,
+			"deal": "111134010000444222224331143000034242222334"
 		},
 		{
 			"id": "bonad-myrrh",
@@ -229,13 +227,13 @@
 				"WLBBBBLLWLBBBBLLWLBBBBLLWLBBBB",
 				"NNNNNNNNNNNNNNNNNNNNNNNNNNNNNN"
 			],
-			"seed": 5,
-			"wins": 0.13,
-			"breaks": 2,
-			"cruxes": 2,
-			"spread": 2,
-			"tries": [3.2, 4, 5],
-			"focus": 0.96
+			"seed": 2,
+			"wins": 0.56,
+			"breaks": 0,
+			"cruxes": 0,
+			"spread": 0,
+			"tries": [1, 1, 1],
+			"focus": 1
 		},
 		{
 			"id": "bonad-the-star",
@@ -287,13 +285,15 @@
 				"LLWLBBBBLLWLBBBBLLWLBBBBLLWLBB",
 				"NNNNNNNNNNNNNNNNNNNNNNNNNNNNNN"
 			],
-			"seed": 4,
-			"wins": 0.5,
+			"seed": 0,
+			"wins": 0.56,
 			"breaks": 1,
 			"cruxes": 1,
 			"spread": 1,
-			"tries": [1, 2.5, 4],
-			"focus": 0.19
+			"tries": [2, 3, 3.8],
+			"focus": 0.27,
+			"push": -1,
+			"deal": "330201110001142244442222333221113304413302444"
 		},
 		{
 			"id": "bonad-the-stable",
@@ -343,14 +343,14 @@
 				"BBLLWLBBBBLLWLBBBBLLWLBBBBLLWL",
 				"NNNNNNNNNNNNNNNNNNNNNNNNNNNNNN"
 			],
-			"seed": 8,
-			"deal": "0220000111100333134144323114433422133122",
-			"wins": 0.13,
-			"breaks": 1,
-			"cruxes": 1,
-			"spread": 1,
-			"tries": [2.2, 3, 3.8],
-			"focus": 0.1
+			"seed": 9,
+			"wins": 0.25,
+			"breaks": 0,
+			"cruxes": 0,
+			"spread": 0,
+			"tries": [1, 2, 3.8],
+			"focus": 0.93,
+			"push": 1
 		},
 		{
 			"id": "bonad-oil-seller",
@@ -400,15 +400,13 @@
 				"GGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
 				"NNNNNNNNNNNNNNNNNNNNNNNNNNNNNN"
 			],
-			"seed": 0,
-			"wins": 0.44,
-			"breaks": 2,
-			"cruxes": 2,
-			"spread": 2,
-			"tries": [1.2, 2, 3.8],
-			"push": -1,
-			"deal": "12402011400111322033342320441444032034120",
-			"focus": 0.61
+			"seed": 8,
+			"wins": 0.63,
+			"breaks": 0,
+			"cruxes": 0,
+			"spread": 0,
+			"tries": [1, 1, 1],
+			"focus": 1
 		},
 		{
 			"id": "bonad-midnight-cry",
@@ -458,15 +456,13 @@
 				"GGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
 				"NNNNNNNNNNNNNNNNNNNNNNNNNNNNNN"
 			],
-			"seed": 16,
-			"wins": 0.69,
-			"breaks": 2,
+			"seed": 6,
+			"wins": 1,
+			"breaks": 1,
 			"cruxes": 1,
 			"spread": 1,
-			"tries": [1, 2, 3.8],
-			"focus": 0.56,
-			"push": 1,
-			"deal": "3420100111122201100000443444432223443331444000333"
+			"tries": [1, 1, 1],
+			"focus": 1
 		},
 		{
 			"id": "bonad-shut-door",
@@ -517,14 +513,14 @@
 				"GGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
 				"NNNNNNNNNNNNNNNNNNNNNNNNNNNNNN"
 			],
-			"seed": 17,
-			"wins": 0.38,
+			"seed": 7,
+			"wins": 0.56,
 			"breaks": 2,
 			"cruxes": 2,
 			"spread": 2,
-			"deal": "111240002431304421222221333304431114100222244",
-			"tries": [1, 2, 3],
-			"focus": 0.94
+			"deal": "10000041144433222233312113111233440400",
+			"tries": [2, 2.5, 7.6],
+			"focus": 1
 		},
 		{
 			"id": "bonad-wise-virgins",
@@ -574,13 +570,14 @@
 				"NNNNNNNNNNNNNNNNNNNNNNNNNNNNNN"
 			],
 			"seed": 5,
-			"wins": 0.63,
-			"breaks": 2,
-			"cruxes": 1,
-			"spread": 1,
-			"tries": [1, 1, 2.8],
+			"wins": 0.94,
+			"breaks": 0,
+			"cruxes": 0,
+			"spread": 0,
+			"tries": [2, 3, 5],
 			"focus": 1,
-			"deal": "431221110033300422244442441130002"
+			"deal": "0011321003344422322042111442331110",
+			"push": 1
 		},
 		{
 			"id": "bonad-fiddler",
@@ -630,14 +627,14 @@
 				"GGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
 				"NNNNNNNNNNNNNNNNNNNNNNNNNNNNNN"
 			],
-			"seed": 7,
+			"seed": 0,
 			"push": 1,
-			"wins": 0.88,
+			"wins": 1,
 			"breaks": 1,
 			"cruxes": 1,
 			"spread": 1,
-			"tries": [1, 2, 2],
-			"focus": 1
+			"tries": [1.2, 3, 5.8],
+			"focus": 0.98
 		},
 		{
 			"id": "bonad-bride-and-groom",
@@ -686,14 +683,14 @@
 				"GGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
 				"NNNNNNNNNNNNNNNNNNNNNNNNNNNNNN"
 			],
-			"seed": 6,
-			"wins": 0.5,
+			"seed": 3,
+			"wins": 0.81,
 			"breaks": 2,
-			"cruxes": 1,
-			"spread": 1,
-			"tries": [1, 1, 1],
-			"focus": 1,
-			"deal": "31301000021122214444334244333231"
+			"cruxes": 2,
+			"spread": 2,
+			"tries": [1, 2, 3.6],
+			"focus": 0.91,
+			"push": -1
 		}
 	]
 }

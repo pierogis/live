@@ -56,14 +56,14 @@
 				"GYSGGGSWGGSGGYSGGGSGGGSGGGSGGGSG"
 			],
 			"seed": 2,
-			"wins": 0.38,
-			"breaks": 2,
-			"cruxes": 3,
+			"wins": 0.31,
+			"breaks": 3,
+			"cruxes": 4,
 			"spread": 2,
-			"tries": [1.2, 3.5, 6.8],
-			"focus": 0.75,
-			"tuning": { "late": 1 },
-			"deal": "10122331000044140400041041343322332122444"
+			"tries": [1, 2, 3.8],
+			"focus": 0,
+			"deal": "1131200000440044441141422223322333323333311",
+			"push": -1
 		},
 		{
 			"id": "apocalypse-white-and-red",
@@ -116,13 +116,13 @@
 				"GYSGGGSWGGSGGKKGGKKGGGKKGGSKGGSG"
 			],
 			"seed": 4,
-			"wins": 0.06,
-			"breaks": 0,
-			"cruxes": 0,
-			"spread": 0,
-			"push": 1,
-			"tries": [3, 4, 5.6],
-			"focus": 1
+			"wins": 0.25,
+			"breaks": 1,
+			"cruxes": 1,
+			"spread": 1,
+			"tries": [3, 5, 8],
+			"focus": 0.98,
+			"deal": "2010010001113324222232444000031111414404314"
 		},
 		{
 			"id": "apocalypse-black-and-pale",
@@ -174,13 +174,13 @@
 				"GYSGGGSWGGSGGKKGGKKGGGKKGGSKGGSG"
 			],
 			"seed": 0,
-			"wins": 0.13,
-			"breaks": 0,
-			"cruxes": 0,
-			"spread": 0,
-			"tries": [2.2, 6, 9],
-			"focus": 0.64,
-			"deal": "441033000001111144444403332222202240000303333"
+			"wins": 0.5,
+			"breaks": 3,
+			"cruxes": 3,
+			"spread": 2,
+			"tries": [2.4, 5.5, 9.8],
+			"focus": 1,
+			"deal": "041033000001111144444403312212022244400343333"
 		},
 		{
 			"id": "apocalypse-trumpets",
@@ -234,15 +234,15 @@
 				"SGGGYGGGSGGGSGGGSGGGSGOGSYGGSGGG",
 				"GYSGGGSWGGSGGYSGGGSGGGSGGGSGGGSG"
 			],
-			"seed": 1,
-			"wins": 1,
+			"seed": 3,
+			"wins": 0.31,
 			"breaks": 2,
-			"cruxes": 1,
-			"spread": 1,
+			"cruxes": 2,
+			"spread": 2,
 			"push": 1,
-			"tries": [2.2, 3, 3.8],
-			"focus": 1,
-			"tuning": { "late": 1 }
+			"tries": [1.2, 3.5, 5],
+			"focus": 0.93,
+			"deal": "341112011110000031333442244442213023332242200000"
 		},
 		{
 			"id": "apocalypse-locusts",
@@ -294,15 +294,14 @@
 				"SGGGYGGGSGKKSGKKSGGKKGSKKYGGSGGG",
 				"GYSGGGSWGGSGGYSGGGSGGGSGGGSGGGSG"
 			],
-			"seed": 3,
-			"wins": 0.38,
-			"breaks": 2,
+			"seed": 0,
+			"wins": 1,
+			"breaks": 3,
 			"cruxes": 1,
 			"spread": 1,
-			"tries": [2.2, 4.5, 11.8],
-			"focus": 0.9,
-			"push": -1,
-			"deal": "111134220000004222223333344441111112221003001443"
+			"tries": [2, 3, 3.8],
+			"focus": 1,
+			"tuning": { "late": 1 }
 		},
 		{
 			"id": "apocalypse-sun-woman",
@@ -355,15 +354,13 @@
 				"SGGGYGGGSGGGSGGGSGGGSGPGSYGGSGGG",
 				"GYSGGGSWGGSGGYSGGGSGGGSGGGSGGGSG"
 			],
-			"seed": 3,
-			"wins": 0.5,
-			"breaks": 6,
-			"cruxes": 2,
+			"seed": 0,
+			"wins": 0.75,
+			"breaks": 2,
+			"cruxes": 1,
 			"spread": 1,
-			"tries": [3, 4.5, 6.8],
-			"focus": 0.55,
-			"push": -1,
-			"tuning": { "late": 1 }
+			"tries": [4, 5, 7.8],
+			"focus": 0.16
 		},
 		{
 			"id": "apocalypse-red-dragon",
@@ -416,13 +413,14 @@
 				"GYSGGGSWGGSGGYSGGGSGGGSGGGSGGGSG"
 			],
 			"seed": 1,
-			"wins": 0.25,
-			"breaks": 4,
-			"cruxes": 2,
-			"spread": 1,
-			"tries": [1.2, 4, 6],
-			"focus": 0.97,
-			"tuning": { "late": 1 }
+			"wins": 0,
+			"breaks": 2,
+			"cruxes": 3,
+			"spread": 2,
+			"tries": [1.2, 4, 5.8],
+			"focus": 1,
+			"tuning": { "late": 1 },
+			"deal": "3111000000114414444430310332323220242223"
 		},
 		{
 			"id": "apocalypse-st-michael",
@@ -475,13 +473,14 @@
 				"GYSGGGSWGGSGGYSGGGSGGGSGGGSGGGSG"
 			],
 			"seed": 2,
-			"wins": 0.25,
-			"breaks": 3,
-			"cruxes": 2,
+			"wins": 0.38,
+			"breaks": 2,
+			"cruxes": 3,
 			"spread": 2,
-			"deal": "11111344000200022222420034444334411113331133332",
-			"tries": [4, 5, 7.8],
-			"focus": 0.96
+			"deal": "11111000000200020004444444112222303331112333332",
+			"tries": [1.6, 5.5, 8.8],
+			"focus": 0.77,
+			"tuning": { "late": 1 }
 		},
 		{
 			"id": "apocalypse-sea-beast",
@@ -531,16 +530,15 @@
 				"BBBBWWLLLWWBBBWWLLLLWWBBBWWLLLWW",
 				"WWLLBBBLLWWWLLBBBBLLWWWLLBBBLLWW"
 			],
-			"seed": 2,
-			"wins": 0,
-			"breaks": 4,
-			"cruxes": 3,
-			"spread": 2,
-			"tries": [3.4, 5.5, 9.6],
-			"focus": 0.95,
-			"push": 1,
-			"deal": "0000111404111111411411100242422222140011333",
-			"tuning": { "late": 1 }
+			"seed": 0,
+			"wins": 0.19,
+			"breaks": 1,
+			"cruxes": 1,
+			"spread": 1,
+			"tries": [4, 5, 7],
+			"focus": 0.98,
+			"push": -1,
+			"deal": "010220101001434014201010021004142121130"
 		},
 		{
 			"id": "apocalypse-babylon-whore",
@@ -592,14 +590,14 @@
 				"BBBBWWLLLWWBBBWWLLLLWWBBBWWLLLWW",
 				"WWLLBBBLLWWWLLBBBBLLWWWLLBBBLLWW"
 			],
-			"seed": 2,
-			"wins": 0.38,
+			"seed": 3,
+			"wins": 0.13,
 			"breaks": 1,
 			"cruxes": 1,
 			"spread": 1,
-			"tries": [1, 2, 2],
-			"focus": 1,
-			"deal": "31000002311132222214343434402122333304200111"
+			"tries": [3, 6.5, 9.8],
+			"focus": 0.89,
+			"deal": "111310000033333310410022224200034441423344"
 		},
 		{
 			"id": "apocalypse-babylon-falls",
@@ -652,14 +650,13 @@
 				"GASGGGSAGGSGGASGGGSGGGSGGGSGGGSG"
 			],
 			"seed": 2,
-			"deal": "002301000021114411144442232233430430000343233",
-			"wins": 0.31,
-			"breaks": 2,
+			"wins": 0.13,
+			"breaks": 1,
 			"cruxes": 1,
 			"spread": 1,
-			"tries": [1, 3, 6.8],
-			"focus": 0.89,
-			"push": 1
+			"tries": [1, 2, 3],
+			"focus": 0.9,
+			"tuning": { "late": 1 }
 		},
 		{
 			"id": "apocalypse-new-jerusalem",
@@ -711,14 +708,12 @@
 				"GYSGGGSWGGSGGYSGLWLLWGSGGGSGGGSG"
 			],
 			"seed": 0,
-			"push": 1,
-			"wins": 0.38,
-			"breaks": 1,
+			"wins": 0.25,
+			"breaks": 3,
 			"cruxes": 2,
 			"spread": 2,
-			"tries": [2, 4.5, 9.6],
-			"focus": 0.12,
-			"tuning": { "late": 1 }
+			"tries": [1.2, 3.5, 8],
+			"focus": 0.22
 		}
 	]
 }

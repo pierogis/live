@@ -49,13 +49,14 @@
 				"OKOOGKOOOKOOOGOOOKOOOKGOOKOO",
 				"OOKOOOKOOOKOOOKOOOKOOOKOOOKO"
 			],
-			"seed": 0,
-			"wins": 1,
-			"breaks": 0,
-			"cruxes": 0,
-			"spread": 0,
-			"tries": [1, 1, 1],
-			"focus": 1
+			"seed": 7,
+			"wins": 0.31,
+			"breaks": 1,
+			"cruxes": 1,
+			"spread": 1,
+			"tries": [1, 1, 2],
+			"focus": 1,
+			"deal": "42230011111241402033302432140024"
 		},
 		{
 			"id": "mice-bury-the-cat-drummer",
@@ -104,9 +105,9 @@
 			],
 			"seed": 0,
 			"wins": 1,
-			"breaks": 1,
-			"cruxes": 1,
-			"spread": 1,
+			"breaks": 0,
+			"cruxes": 0,
+			"spread": 0,
 			"tries": [1, 1, 1],
 			"focus": 1
 		},
@@ -157,12 +158,13 @@
 				"OOKOOOKOOOKOOOKOOOKOOOKOOOKO"
 			],
 			"seed": 0,
-			"wins": 1,
+			"wins": 0.44,
 			"breaks": 0,
-			"cruxes": 0,
-			"spread": 0,
-			"tries": [1, 1, 1],
-			"focus": 1
+			"cruxes": 1,
+			"spread": 1,
+			"tries": [2, 3, 4],
+			"focus": 1,
+			"deal": "11131221223000144313401232444322234"
 		},
 		{
 			"id": "mice-bury-the-cat-horn",
@@ -210,7 +212,7 @@
 				"OGOOOKOOOKGOOKOOOKOGOKOOOKOO",
 				"OOKOOOGOGOKOOOKOOOKOOOKOOOKO"
 			],
-			"seed": 0,
+			"seed": 1,
 			"wins": 1,
 			"breaks": 0,
 			"cruxes": 0,
@@ -268,9 +270,9 @@
 			"breaks": 0,
 			"cruxes": 0,
 			"spread": 0,
-			"tries": [1, 3.5, 6],
-			"focus": 1,
-			"deal": "311112302222224422301134320300"
+			"tries": [1, 2, 5.6],
+			"focus": 0.92,
+			"deal": "311112302222224422301134312000"
 		},
 		{
 			"id": "mice-bury-the-cat-cats-head",
@@ -316,14 +318,13 @@
 				"OKOGOKOOOKOOGKOOOKOOOGOOOKOO",
 				"OOKOOOKOOOKOOOKOOOKOOOKOOOKO"
 			],
-			"seed": 0,
-			"wins": 1,
+			"seed": 8,
+			"wins": 0.44,
 			"breaks": 0,
 			"cruxes": 0,
 			"spread": 0,
-			"tries": [1, 1.5, 2],
-			"focus": 0.9,
-			"push": 1
+			"tries": [1, 1, 1],
+			"focus": 1
 		},
 		{
 			"id": "mice-bury-the-cat-tied-paws",
@@ -425,7 +426,7 @@
 			"breaks": 0,
 			"cruxes": 0,
 			"spread": 0,
-			"tries": [1, 1.5, 2],
+			"tries": [1, 1, 2],
 			"focus": 1
 		},
 		{
@@ -473,13 +474,14 @@
 				"OKOOGKOOOKOOOGOOOKOOOKGOOKOO",
 				"OOKOOOKOOOKOOOKOOOKOOOKOOOKO"
 			],
-			"seed": 4,
-			"wins": 0.75,
-			"breaks": 0,
-			"cruxes": 0,
-			"spread": 0,
-			"tries": [2, 3, 3.8],
-			"focus": 1
+			"seed": 0,
+			"wins": 0.69,
+			"breaks": 1,
+			"cruxes": 1,
+			"spread": 1,
+			"tries": [1, 3.5, 8],
+			"focus": 0.98,
+			"deal": "33021023303244442141114143111234403"
 		},
 		{
 			"id": "mice-bury-the-cat-fish",
@@ -525,12 +527,11 @@
 				"OKOGOKOOOKOOGKOOOKOOOGOOOKOO",
 				"OOKOOOKOOOKOOOKOOOKOOOKOOOKO"
 			],
-			"seed": 0,
+			"seed": 1,
 			"wins": 1,
-			"breaks": 1,
+			"breaks": 0,
 			"cruxes": 0,
 			"spread": 0,
-			"deal": "100302412113323143230400013044343132242110",
 			"tries": [1, 1, 1],
 			"focus": 1
 		},
@@ -632,8 +633,8 @@
 				"OGOOOKOOOKGOOKOOOKOGOKOOOKOO",
 				"OOKOOOKOOOKOOOKOOOKOOOKOOOKO"
 			],
-			"seed": 2,
-			"wins": 0.5,
+			"seed": 0,
+			"wins": 1,
 			"breaks": 0,
 			"cruxes": 0,
 			"spread": 0,

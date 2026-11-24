@@ -1427,10 +1427,6 @@ export class Clock {
 		this.gear = gap > (g === 4 ? 18 : 24) ? 4 : 2;
 	}
 
-	crowd(n: number) {
-		this.gear = n <= (this.gear === 4 ? 5 : 3) ? 4 : 2;
-	}
-
 	#ms(s: number) {
 		const q = Math.floor(s / 4);
 		const p = s - 4 * q;

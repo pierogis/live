@@ -130,23 +130,6 @@ test('the gear follows the pace of moves, without flickering', () => {
 	assert.equal(c.gear, 2, 'one pause doesn\u2019t change the gear');
 });
 
-test('the gear follows how many things are on their way', () => {
-	const c = new Clock();
-	c.start(0, 100);
-	c.crowd(2);
-	assert.equal(c.gear, 4);
-	c.crowd(5);
-	assert.equal(c.gear, 4, 'stays in quarters until clearly busier');
-	c.crowd(8);
-	assert.equal(c.gear, 2);
-	c.crowd(30);
-	assert.equal(c.gear, 2, 'never quicker than eighths');
-	c.crowd(4);
-	assert.equal(c.gear, 2, 'stays in eighths until clearly quieter');
-	c.crowd(3);
-	assert.equal(c.gear, 4);
-});
-
 test('every level’s song settings are ones a song can have', () => {
 	for (const game of ['mosaic', 'forage'] as const) {
 		for (const l of loadLevels<Picture>(game)) {

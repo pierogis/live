@@ -7,6 +7,7 @@
 	import { levelDifficulty } from './difficulty';
 	import { forageSave } from './save';
 	import { inkOn, lighten } from '../shared/ink';
+	import { music } from '../shared/sound';
 	import LevelEnd from '../shared/game/LevelEnd.svelte';
 	import GameBar from '../shared/game/GameBar.svelte';
 	import LevelNav from '../shared/game/LevelNav.svelte';
@@ -37,19 +38,20 @@
 
 	function checkFinished(c: number) {
 		const s = game;
-		if (!s || finished.has(c)) return;
-		const hex = s.colors[c].hex;
-		if (ants?.coming(hex) || E.foodLeft(s, c)) return;
+		if (!s || finished.has(c) || E.foodLeft(s, c)) return;
 		finished.add(c);
-		ctl.finished(hex);
+		ctl.finished(s.colors[c].hex);
 	}
 
-	function arrived(hex: string, at: number) {
-		ctl.touch();
-		ctl.music?.note(hex, false, at);
-		const c = game?.colors.findIndex((x) => x.hex === hex) ?? -1;
-		if (c >= 0) checkFinished(c);
-		if (game && E.isWon(game)) settle();
+	const clock = music.clock;
+	// The clock step of engine tick 0, a multiple of 4 so the engine's beat lines are the clock's.
+	let base = 0;
+	const tickAt = (t: number) => clock.time(base + t);
+
+	function rebase(s: State) {
+		ants?.clear();
+		base = 4 * Math.ceil((clock.step(performance.now()) + 1 - s.t) / 4);
+		clock.gear = s.gear;
 	}
 
 	const ctl = new LevelControl<Level, State>(
@@ -59,7 +61,7 @@
 			isWon: E.isWon,
 			isStuck: E.isStuck,
 			reset: (s) => {
-				ants?.clear();
+				rebase(s);
 				finished = new Set(s.colors.map((_, c) => c).filter((c) => !E.foodLeft(s, c)));
 			},
 			rhythm: {
@@ -95,10 +97,8 @@
 	const view = $derived.by(() => {
 		void ctl.version;
 		if (!game) return null;
-		const alive = game.alive.slice();
-		for (const cell of ants?.bound ?? []) alive[cell] = true;
 		return {
-			alive,
+			alive: game.alive.slice(),
 			slots: game.slots.slice(),
 			left: E.blocksLeft(game),
 			dispensers: new Map(game.dispensers?.map((d) => [d.cell, E.dispensing(d)]))
@@ -198,8 +198,6 @@
 		return `${name} colony, ${plural(e.n, 'ant', 'ants')}${e.link !== undefined ? ', linked' : ''}`;
 	}
 
-	let lastTick = 0;
-
 	function send(col: number) {
 		const s = game;
 		if (!s || ctl.overlay || E.isWon(s)) return;
@@ -212,6 +210,7 @@
 		}
 		ctl.record(before);
 		ctl.touch();
+		clock.gear = s.gear;
 		ctl.music?.tap();
 		launch(r.dispatched);
 	}
@@ -239,7 +238,6 @@
 				stageEl!.querySelector(`[data-slot="${d.slot}"]`)?.getBoundingClientRect()
 			])
 		);
-		ctl.clock.crowd(ants.bound.size + list.length);
 		for (const d of list) {
 			const slot = slotRects.get(d.slot);
 			if (!slot) continue;
@@ -251,9 +249,7 @@
 			}
 			const path = [{ x: sx, y: slot.top - box.top }, { x: sx, y: edgeY }, ...pts.slice(j).map(at)];
 			const size = Math.max(3, Math.round(cellPx * 0.32));
-			// Arrive on the clock's next gear line, so every arrival sounds on the beat.
-			const arrives = ctl.clock.next(lastTick + d.eta * ctl.clock.ms, ctl.clock.gear);
-			ants.run(path, d.cell, arrives, s.colors[d.c].hex, size);
+			ants.run(path, tickAt(s.t + d.eta), s.colors[d.c].hex, size);
 		}
 	}
 
@@ -261,26 +257,21 @@
 		const s = game;
 		if (!s || ctl.overlay || ctl.won) return;
 		const r = E.tick(s);
+		clock.gear = s.gear;
 		if (r.dispatched.length) {
 			ctl.touch();
 			launch(r.dispatched);
 		}
 		if (r.eaten.length) {
 			ctl.touch();
-			if (ctl.still) ctl.music?.note(s.colors[r.eaten[0].c].hex);
+			for (const e of r.eaten) ctl.music?.note(s.colors[e.c].hex, false, tickAt(s.t));
 			if (r.unlocked.length) {
 				ctl.say(`Column ${r.unlocked.map((k) => k + 1).join(' and ')} opened.`);
 				ctl.music?.chime();
 			}
 			for (const c of new Set(r.eaten.map((e) => e.c))) checkFinished(c);
-			if (r.won) settle();
-		} else {
-			settle();
 		}
-	}
-
-	function settle() {
-		if (!ants?.bound.size) ctl.settle();
+		ctl.settle();
 	}
 
 	function explain(reason: string, col: number) {
@@ -296,24 +287,25 @@
 		}
 	}
 
+	const CATCH_UP = 32;
+
 	onMount(() => {
 		const unmount = ctl.mount();
-		let start = performance.now();
-		let pace = ctl.clock.ms;
 		let timer = 0;
 		const loop = () => {
-			const now = performance.now();
-			if (ctl.clock.ms !== pace) {
-				start = lastTick;
-				pace = ctl.clock.ms;
+			const s = game;
+			const running = () => game === s && !ctl.overlay && !ctl.won;
+			let next = performance.now() + clock.ms;
+			if (s && running()) {
+				const due = (t: number) => tickAt(t) <= performance.now() + 1;
+				// Long stalls (a hidden tab) start a fresh beat; short ones catch up tick by tick.
+				if (due(s.t + CATCH_UP)) rebase(s);
+				while (running() && due(s.t + 1)) runTick();
+				if (running()) next = tickAt(s.t + 1);
 			}
-			// Time each tick from the first at this tempo, so ticks never drift.
-			lastTick = start + Math.round((now - start) / pace) * pace;
-			runTick();
-			timer = window.setTimeout(loop, lastTick + pace - performance.now());
+			timer = window.setTimeout(loop, Math.max(0, next - performance.now()));
 		};
-		lastTick = start;
-		timer = window.setTimeout(loop, pace);
+		timer = window.setTimeout(loop, 0);
 		return () => {
 			unmount();
 			clearTimeout(timer);
@@ -516,7 +508,7 @@
 			<div
 				class="ant-layer"
 				{@attach (node) => {
-					ants = new AntLayer(node, arrived, () => BEAT_TICKS * ctl.clock.ms);
+					ants = new AntLayer(node, () => BEAT_TICKS * clock.ms);
 				}}
 				aria-hidden="true"
 			></div>

@@ -77,8 +77,39 @@ test('time: ants leave one at a time and the food goes when they get there', () 
 		ticks++;
 	}
 	assert.ok(F.isWon(s));
-	assert.ok(most <= 2, 'at most one food per colony per tick');
+	assert.ok(most <= 4, "a beat line gathers at most two of each colony's ants");
 	assert.ok(slotsFree(s), 'colonies have left their slots');
+});
+
+test('ants land on the beat: food goes only on ticks the gear divides', () => {
+	const s = F.buildPuzzle(packs[0].levels[3]);
+	const rng = makeRng(3);
+	const onBeat = (list: F.Dispatch[]) => {
+		for (const d of list) assert.equal((s.t + d.eta) % s.gear, 0, `lands on a ${s.gear}-tick line`);
+	};
+	let meals = 0;
+	for (let n = 0; n < 400 && !F.isWon(s); n++) {
+		const legal = F.legalPicks(s);
+		if (legal.length && rng() < 0.2) {
+			const r = F.send(s, legal[Math.floor(rng() * legal.length)]);
+			if (r.ok) onBeat(r.dispatched);
+		}
+		const r = F.tick(s);
+		onBeat(r.dispatched);
+		if (r.eaten.length) {
+			assert.equal(s.t % 2, 0, `food went on tick ${s.t}`);
+			meals++;
+		}
+	}
+	assert.ok(meals > 0);
+});
+
+test('landings slow to quarters while few ants walk, eighths once busy', () => {
+	assert.equal(F.crowdGear(2, 2), 4);
+	assert.equal(F.crowdGear(5, 4), 4, 'stays in quarters until clearly busier');
+	assert.equal(F.crowdGear(8, 4), 2);
+	assert.equal(F.crowdGear(4, 2), 2, 'stays in eighths until clearly quieter');
+	assert.equal(F.crowdGear(3, 2), 4);
 });
 
 test('a colony frees its slot as soon as it sends its last ant', () => {
@@ -266,9 +297,9 @@ test('a dispenser puts eaten food of its color back at once, so nothing behind i
 	const s = withDispenser(make(['AAA', 'ABA', 'AAA'], [[[0, 10]], [[1, 1]]]), 8, [0], [3]);
 	assert.equal(F.blocksLeft(s), 7 + 1 + 3, 'the picture, and the 3 still in the dispenser');
 	assert.ok(F.send(s, 0).ok);
-	const [first] = nextMeal(s);
-	assert.ok(s.alive[first.cell], 'a new A took its place');
-	assert.deepEqual(F.dispensing(s.dispensers![0]), { c: 0, left: 2 });
+	const meal = nextMeal(s);
+	assert.ok(s.alive[meal[0].cell], 'a new A took its place');
+	assert.deepEqual(F.dispensing(s.dispensers![0]), { c: 0, left: 3 - meal.length });
 	assert.equal(F.exposedOf(s, 1).length, 0, 'the B is still covered');
 	for (let t = 0; t < 200 && s.slots.some(Boolean); t++) F.tick(s);
 	for (let t = 0; t < 50 && s.walking.length; t++) F.tick(s);
