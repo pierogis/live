@@ -1,6 +1,7 @@
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
 	"name": "careers",
+	"account_id": "9df979c2fee5a10558eccd5760d3e2fd",
 	"main": ".svelte-kit/cloudflare/_worker.js",
 	"compatibility_date": "2025-08-07",
 	"compatibility_flags": ["nodejs_compat"],
